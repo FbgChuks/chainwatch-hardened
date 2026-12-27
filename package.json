@@ -1,0 +1,17 @@
+{
+  "description": "Hardened multi-chain wallet balance watcher with email and Telegram alerts",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "UNLICENSED",
+  "main": "src/server.js",
+  "name": "chainwatch",
+  "private": true,
+  "scripts": {
+    "hash-password": "node scripts/hash-password.js",
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "type": "commonjs",
+  "version": "3.0.0"
+}
